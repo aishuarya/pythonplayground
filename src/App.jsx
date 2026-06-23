@@ -3,7 +3,7 @@ import StatusBar from "./components/StatusBar";
 import CodeEditor from "./components/CodeEditor";
 import OutputPanel from "./components/OutputPanel";
 import SavedPrograms from "./components/SavedPrograms";
-
+import Navbar from "./components/Navbar";
 import useExecution from "./hooks/useExecution";
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
   return (
     <div className="container">
 
-      <Toolbar />
+     <Navbar />
 
       <StatusBar />
 

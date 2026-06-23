@@ -130,3 +130,91 @@
   padding: 12px;
   background: white;
 }
+/* NAVBAR */
+
+.navbar {
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 24px;
+
+  background: #0f172a;
+
+  border-bottom: 1px solid #1e293b;
+}
+
+.app-title {
+  font-size: 24px;
+  font-weight: 700;
+
+  color: white;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 12px;
+}
+.save-btn {
+  background: transparent;
+
+  color: white;
+
+  border: 1px solid #334155;
+
+  padding: 12px 22px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.save-btn:hover {
+  background: #1e293b;
+}
+.run-btn {
+  background: #7c6cf5;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 28px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 700;
+
+  font-size: 15px;
+
+  transition: 0.2s;
+}
+
+.run-btn:hover {
+  opacity: 0.9;
+}
+body {
+  margin: 0;
+
+  background: #020617;
+
+  color: white;
+
+  font-family: Inter, sans-serif;
+}
+.output-container h3,
+.output-container pre {
+  color: #111827;
+}
+.saved-container {
+  background: white;
+  color: #111827;   /* add this */
+}
